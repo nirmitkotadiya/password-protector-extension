@@ -1,0 +1,125 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.logo { font-size: 40px; }
+
+h1 { font-size: 24px; font-weight: 700; }
+
+.subtitle { color: #94a3b8; font-size: 14px; margin-top: 2px; }
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+h2 { font-size: 15px; font-weight: 600; margin-bottom: 16px; color: #cbd5e1; }
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input[type="url"],
+input[type="password"],
+input[type="text"] {
+  flex: 1;
+  min-width: 140px;
+  padding: 10px 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus { border-color: #60a5fa; }
+
+button {
+  padding: 10px 20px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+button:hover { background: #2563eb; }
+
+.error {
+  color: #f87171;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.empty-state {
+  color: #64748b;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.site-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #334155;
+  gap: 12px;
+}
+
+.site-item:last-child { border-bottom: none; }
+
+.site-info { flex: 1; min-width: 0; }
+
+.site-url {
+  font-size: 14px;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.site-pass {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.delete-btn {
+  padding: 6px 14px;
+  background: #7f1d1d;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover { background: #991b1b; }
+
+.hidden { display: none; }

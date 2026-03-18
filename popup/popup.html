@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Protector</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="logo">🔒</span>
+      <h1>Password Protector</h1>
+    </div>
+
+    <div id="status-section">
+      <div id="not-protected" class="status-box info hidden">
+        <p>This site is not protected.</p>
+        <a href="#" id="go-to-options">Manage protected sites →</a>
+      </div>
+
+      <div id="already-unlocked" class="status-box success hidden">
+        <p>✅ This site is unlocked for this tab.</p>
+      </div>
+
+      <div id="unlock-form" class="hidden">
+        <p class="site-url" id="site-url"></p>
+        <input type="password" id="password-input" placeholder="Enter password" autofocus />
+        <button id="unlock-btn">Unlock</button>
+        <p id="error-msg" class="error hidden">Wrong password. Try again.</p>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

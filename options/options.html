@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Protector — Options</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="logo">🔒</span>
+      <div>
+        <h1>Password Protector</h1>
+        <p class="subtitle">Manage your protected sites</p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Add Protected Site</h2>
+      <div class="form-row">
+        <input type="url" id="url-input" placeholder="https://example.com" />
+        <input type="password" id="pass-input" placeholder="Password" />
+        <button id="add-btn">Add</button>
+      </div>
+      <p id="form-error" class="error hidden"></p>
+    </section>
+
+    <section class="card">
+      <h2>Protected Sites</h2>
+      <div id="sites-list">
+        <p class="empty-state" id="empty-msg">No protected sites yet.</p>
+      </div>
+    </section>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
